@@ -25,13 +25,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "c-cn-hp",
     "status": "down",
-    "uptime": "7.60%",
-    "uptimeDay": "29.45%",
+    "uptime": "7.59%",
+    "uptimeDay": "22.34%",
     "uptimeWeek": "7.94%",
     "uptimeMonth": "10.83%",
-    "uptimeYear": "7.60%",
+    "uptimeYear": "7.59%",
     "time": 2401,
-    "timeDay": 3664,
+    "timeDay": 4133,
     "timeWeek": 2991,
     "timeMonth": 2538,
     "timeYear": 2401,
@@ -76,7 +76,7 @@
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1430,
-      "2026-12-12": 414
+      "2026-12-12": 525
     }
   },
   {
