@@ -1,7 +1,7 @@
 url: $SECRET_C_CN_HP
-status: down
-code: 403
-responseTime: 1511
-lastUpdated: 2026-12-25T02:57:42.657Z
+status: up
+code: 200
+responseTime: 1364
+lastUpdated: 2026-12-25T05:41:19.665Z
 startTime: 2026-11-02T11:18:30.485Z
 generator: Upptime <https://github.com/upptime/upptime>
