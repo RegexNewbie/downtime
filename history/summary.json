@@ -13,7 +13,7 @@
     "time": 1188,
     "timeDay": 1180,
     "timeWeek": 1045,
-    "timeMonth": 1137,
+    "timeMonth": 1143,
     "timeYear": 1188,
     "dailyMinutesDown": {
       "2026-11-13": 481
@@ -24,17 +24,17 @@
     "url": "$SECRET_C_CN_HP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "c-cn-hp",
-    "status": "down",
+    "status": "up",
     "uptime": "10.56%",
-    "uptimeDay": "0.00%",
+    "uptimeDay": "0.01%",
     "uptimeWeek": "24.85%",
     "uptimeMonth": "15.18%",
     "uptimeYear": "10.56%",
-    "time": 2340,
-    "timeDay": 1511,
-    "timeWeek": 2081,
-    "timeMonth": 2344,
-    "timeYear": 2340,
+    "time": 2329,
+    "timeDay": 1438,
+    "timeWeek": 2045,
+    "timeMonth": 2351,
+    "timeYear": 2329,
     "dailyMinutesDown": {
       "2026-11-03": 1350,
       "2026-11-02": 761,
@@ -89,7 +89,7 @@
       "2026-12-22": 1376,
       "2026-12-23": 999,
       "2026-12-24": 1303,
-      "2026-12-25": 309
+      "2026-12-25": 341
     }
   },
   {
@@ -106,7 +106,7 @@
     "time": 4304,
     "timeDay": 2403,
     "timeWeek": 2090,
-    "timeMonth": 3620,
+    "timeMonth": 3625,
     "timeYear": 4304,
     "dailyMinutesDown": {
       "2026-11-13": 369,
